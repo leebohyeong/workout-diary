@@ -1,0 +1,46 @@
+.section {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+.section h4 {
+    font-size: 22px;
+}
+
+.section input,
+.section textarea {
+    background-color: #eee;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 20px;
+}
+
+.section input {
+    max-width: 50%;
+}
+
+.content-section textarea {
+    flex: 1;
+    min-height: 200px;
+}
+
+.emotion-section{
+    gap:5px;
+}
+
+.emotion-section__list {
+    display: flex;
+    gap: 4px
+}
+
+.button-section {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 4px;
+}
+
+.button-section button {
+    flex: 1;
+}
