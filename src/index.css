@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dongle&display=swap');
 
 /* ✅ 1. 색을 변수로 모아두기 (라이트 모드 = 기본값) */
 :root {
@@ -24,7 +24,7 @@
 }
 
 body * {
-    font-family: 'Nanum Pen Script', cursive;
+    font-family: "Dongle", sans-serif;
 }
 html,
 body {

@@ -3,6 +3,7 @@
     margin: 20px 0;
     gap: 10px;
 }
+
 .DiaryList .menu-bar select{
     cursor: pointer;
     border: none;
@@ -11,6 +12,17 @@
     border-radius: 5px;
     font-size: 18px;
 }
+
 .DiaryList .menu-bar button{
     flex: 1;
+}
+
+.DiaryList .search {
+    max-width: 300px;
+    width: 100%;
+    height: 30px;
+}
+
+.DiaryList .search::placeholder {
+    font-size: 18px;
 }
