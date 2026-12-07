@@ -7,7 +7,7 @@
 }
 
 .img-section {
-    min-width: 120px;
+    max-width: 120px;
     height: 80px;
     display: flex;
     justify-content: center;
@@ -17,7 +17,9 @@
 }
 
 .img-section img {
-    width: 50%;
+    object-fit: contain;
+    width: 100%;
+    aspect-ratio: 16/9;
 }
 
 .img-section.bg-1 {
@@ -39,13 +41,20 @@
 .img-section.bg-5 {
     background-color: rgb(253, 86, 95);
 }
+
 .info-section{
     flex: 1;
     cursor: pointer;
 }
+
 .info-section .content{
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
     font-size: 18px;
 }
+
 .info-section .created-date{
     font-size: 25px;
     font-weight: bold;
