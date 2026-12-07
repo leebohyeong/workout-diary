@@ -7,12 +7,27 @@ const DiaryList = ({ data }) => {
     const nav = useNavigate()
     const [sortType, setSortType] = useState('latest')
 
+    const [search,setSearch]=useState('')
+    
+    const onChangeSearch=(e)=>{
+        setSearch(e.target.value)
+    }
+
+    const getSearchedData=()=>{
+        if(search.trim()===''){
+            return data
+        }
+        return data.filter((item)=>
+            item.content.toLowerCase().includes(search.trim().toLowerCase())
+        )
+    }
+
     const onChangeSortType = (e) => {
         setSortType(e.target.value)
     }
 
     const getSortedData = () => {
-        return data.toSorted((a, b) => {
+        return getSearchedData().toSorted((a, b) => {
             if (sortType == 'oldest') {
                 return Number(a.createdDate) - Number(b.createdDate)
             } else {
@@ -32,6 +47,7 @@ const DiaryList = ({ data }) => {
                 </select>
                 <Button text="새 운동 기록 쓰기" type="POSITIVE" onClick={() => nav('/new')} />
             </div>
+            <input type="text" className='search' placeholder='운동 기록 검색' value={search} onChange={onChangeSearch}  />
             <div className="list-wrapper">
                 {sortData.map((item) => (
 

@@ -3,7 +3,11 @@ import Header from './../components/Header'
 import Button from './../components/Button'
 import DiaryList from '../components/DiaryList'
 import {DiaryStateContext} from '../App'
+import useTitle from '../hooks/useTitle'
+
 const Home = () => {
+  useTitle('운동 기록지')
+
   const [pivotDate,setPivotDate]=useState(new Date())
   const data = useContext(DiaryStateContext)
   const onIncreamentMonth=()=>{
