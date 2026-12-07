@@ -1,6 +1,7 @@
 .Header h1 {
-    text-align: center;
     color: var(--text);
+    text-align: center;
+    font-size: 40px;
 }
 
 .Header__content {

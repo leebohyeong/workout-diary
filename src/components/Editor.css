@@ -1,10 +1,16 @@
+.Editor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 .section {
     display: flex;
     flex-direction: column;
-    margin-bottom: 40px;
 }
 
 .section h4 {
+    margin-bottom: 10px;
     font-size: 22px;
 }
 
