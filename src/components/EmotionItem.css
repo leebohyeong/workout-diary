@@ -1,7 +1,7 @@
 .EmotionItem {
     padding: 20px;
     text-align: center;
-    background-color: #eee;
+    background-color: var(--sub-bg);
     border-radius: 5px;
     cursor: pointer;
 }
@@ -10,6 +10,11 @@
     width: 100%;
     object-fit: cover;
     aspect-ratio: 1;
+}
+
+.EmotionItem img + p {
+    font-size: 18px;
+    color: var(--text);
 }
 
 .EmotionItem.item_on_1 {

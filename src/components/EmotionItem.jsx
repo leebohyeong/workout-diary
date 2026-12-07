@@ -8,7 +8,7 @@ const EmotionItem = ({emotionId, emotionName, isSelected, onClick}) => {
     onClick={onClick}
     className={`EmotionItem ${isSelected ? `item_on_${emotionId}`: ""}`}>
         <img src={getEmotionImage(emotionId)} alt={emotionName} />
-        <div>{emotionName}</div>
+        <p>{emotionName}</p>
     </div>
   )
 }
