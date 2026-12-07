@@ -7,7 +7,9 @@
 }
 
 .EmotionItem img {
-    width: 80%;
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 1;
 }
 
 .EmotionItem.item_on_1 {

@@ -50,7 +50,7 @@ const Editor = ({initData,onSubmit}) => {
         name='createdDate' onChange={onChangeInput}/>
       </section>
       <section className="section emotion-section">
-        <h4>오늘 컨디션</h4>
+        <h4>오늘 운동</h4>
         <div className='emotion-section__list'>
           {emotionList.map((item)=>(
             <EmotionItem 
