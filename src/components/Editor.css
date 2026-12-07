@@ -10,7 +10,7 @@
 
 .section input,
 .section textarea {
-    background-color: #eee;
+    background-color: var(--sub-bg);
     border: none;
     border-radius: 5px;
     padding: 10px 20px;
